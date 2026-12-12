@@ -12,7 +12,7 @@ jobs:
   checks:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Validate JSON files
         run: |
@@ -81,7 +81,7 @@ jobs:
     if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: _redirects matches lucafchala.com
         run: |
           curl -fsSL https://raw.githubusercontent.com/lucafchala/lucafchala.com/main/_redirects -o apex_redirects
