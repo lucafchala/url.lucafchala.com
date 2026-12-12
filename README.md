@@ -39,7 +39,7 @@ Hand-owned files: `README.md`, `CLAUDE.md`, `_headers`, `robots.txt`, `icon.svg`
 ## Architecture
 
 - **Host:** Cloudflare Pages; the dash's commits trigger deploys.
-- **CSP:** `script-src 'self'`, `font-src 'self'` (self-hosted fonts), `connect-src 'self'`, `object-src 'none'`, COOP/CORP. There are no inline scripts or handlers.
+- **CSP:** `script-src 'self'`, `font-src 'self'` (self-hosted fonts), `connect-src 'self'`, `object-src 'none'`, `upgrade-insecure-requests`, COOP/CORP. `style-src` keeps `'unsafe-inline'` because the generated `index.html`/`404.html` carry a `<style>` block (dropping it means changing the dash generators first). There are no inline scripts or handlers.
 - **Headers:** `/data.json` is served with `Access-Control-Allow-Origin: *`, so the 404 page on lucafchala.com can read it for suggestions.
 
 ## CI (`.github/workflows/checks.yml`)
