@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded',function(){
     var b=e.target.closest&&e.target.closest('[data-copy]');if(!b)return;
     copyText(b.getAttribute('data-copy')).then(function(){b.textContent=t('copied');b.classList.add('ok')},function(){b.textContent=t('copy_failed')}).then(function(){setTimeout(function(){b.textContent=t('copy');b.classList.remove('ok')},2000)});
   });
-  function openHash(){var id=decodeURIComponent(location.hash.slice(1));var g=id&&document.getElementById(id);if(g&&g.tagName==='DETAILS'){g.open=true;g.dataset.open='1';g.scrollIntoView()}}
+  function openHash(){var id;try{id=decodeURIComponent(location.hash.slice(1))}catch(e){return}var g=id&&document.getElementById(id);if(g&&g.tagName==='DETAILS'){g.open=true;g.dataset.open='1';g.scrollIntoView()}}
   window.addEventListener('hashchange',openHash);openHash();
   document.addEventListener('keydown',function(e){if(e.key==='/'&&!/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)){e.preventDefault();q.focus()}});
 });
