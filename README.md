@@ -33,7 +33,7 @@ Hand-owned files: `README.md`, `CLAUDE.md`, `_headers`, `robots.txt`, `sitemap.x
 - **Filter** box: matches slug and destination, opens matching groups, restores them when cleared, shows "N of M". Press `/` to focus it.
 - **Copy** puts the canonical short link `https://lucafchala.com/<slug>` on the clipboard, with a fallback for non-secure contexts and an `aria-live` confirmation. **Open** goes straight to the destination.
 - **Deep links:** `url.lucafchala.com/#events` opens and scrolls to that group.
-- PT/EN and dark/light, shared with every `*.lucafchala.com` site (`lf_lang` / `lf_theme` cookies).
+- PT/EN and dark/light, shared with every `*.lucafchala.com` site (`lf_lang` / `lf_theme` cookies), read again when the page returns without reloading (Back button, a tab left open).
 - Meta description, canonical and Open Graph tags; no horizontal scrolling at 360 px; axe-clean in both themes.
 
 ## Architecture
